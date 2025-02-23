@@ -59,7 +59,7 @@ student is enrolled on. Hint: can you call a method through the course attribute
 the course name and code). Then call the 'enrol' method on the student object you created
 previously and pass in the object of course.
 
-![image](https://github.com/user-attachments/assets/747228ef-ce6a-4915-933d-92fa28d72660)
+![image](https://github.com/user-attachments/assets/10752ee4-c857-4666-bc58-d62c8054e035)
 
 12.Finally, test that the student object has enrolled on the course by calling the print method on the
 student object. This should display both the student details as well as the course details.

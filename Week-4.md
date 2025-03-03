@@ -7,7 +7,7 @@ module name and code should be passed into the constructor.
 class. Then in your Course constructor, add four module objects (with module names and codes) to
 the module ArrayList.
 
-![image](https://github.com/user-attachments/assets/a5acfcce-84b9-4264-b438-2450631f84ab)
+![image](https://github.com/user-attachments/assets/3f52df62-d051-4902-9559-a35008156d2b)
 
 3. Now modify the print method of the Course class to output the details of the four modules that are
 stored in the arraylist.

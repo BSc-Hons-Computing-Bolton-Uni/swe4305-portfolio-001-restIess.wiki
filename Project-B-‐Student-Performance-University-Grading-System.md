@@ -16,19 +16,19 @@ Project B is a simple university grading system that manages students, modules, 
 
 ## Class Descriptions
 
-**Main**
+### **Main**
 The Main class is the starting point of the application. It presents a menu-driven interface that loops until the user chooses to exit. It interacts with the University System class for all core operations.
 
-**UniversitySystem**
+### **UniversitySystem**
 This service class manages collections of Student and Module objects. It provides methods for adding students, modules, and marks, as well as viewing student grades. It handles validation and coordinates data flow between models.
 
-**Student**
+### **Student**
 The Student class represents a student with an ID, name, and a map of marks for each module. It allows marks to be added or updated per module and supports retrieval of all marks for grade viewing.
 
-**Module**
+### **Module**
 The Module class represents a university module with a code, title, and a map of student marks. It provides methods to add marks and retrieve all associated student scores.
 
-**GradeCalculator**
+### **GradeCalculator**
 (Utility class, assumed based on usage) Responsible for calculating grade letters and classifications based on numeric marks.
 
 Note: For this project as I required the use of more classes, I separated some classes apart into sub-folders within my project folder titled: model, service and util. This made it easier for me to manage what I was doing by separating the classes based on their jobs.

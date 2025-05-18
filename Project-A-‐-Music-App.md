@@ -3,6 +3,7 @@ Project A is a simple music streaming application that manages a small music lib
 
 ## Design
 Use Case Diagram
+
 ![image](https://github.com/user-attachments/assets/edf7cf38-26e1-42f7-b1c4-4a085a7f0445)
 
 **Use Cases and Descriptions**

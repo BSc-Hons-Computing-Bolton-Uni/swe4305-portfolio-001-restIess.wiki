@@ -25,3 +25,4 @@ The MusicApp class acts as the entry point for the application. It maintains the
 ### Song
 The song class models a song with attributes: title, artist, and play count. Once created, the title and artist remain fixed, while the play count can be accessed and displayed. The class also overrides toString() for clean, formatted output.
 
+I created my diagrams using PlantUML.

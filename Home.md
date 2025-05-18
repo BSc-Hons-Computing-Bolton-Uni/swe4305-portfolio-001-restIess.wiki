@@ -1,3 +1,13 @@
+# Object Oriented Programming
+# SWE4305
+# Mark Thwaite
+## Tutor: Andrew Stephenson
+## Due Date: 20/05/2025
+
+
+
+
+
 The purpose of this module is to give me a thorough introduction to the theory and practice of object oriented programming. For most students taking this module, this will be a first insight into computer programming using an object oriented (OO) programming language so no prior knowledge is assumed. 
 
 Initially I will be introduced to OO concepts such as classes, objects, constructors, methods etc. and later introduced to more complex concepts such as aggregation and inheritance. I will be taught to design, implement and test simple classes; this leads into

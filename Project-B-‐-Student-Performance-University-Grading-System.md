@@ -34,3 +34,7 @@ The Module class represents a university module with a code, title, and a map of
 Note: For this project as I required the use of more classes, I separated some classes apart into sub-folders within my project folder titled: model, service and util. This made it easier for me to manage what I was doing by separating the classes based on their jobs.
 
 For my diagrams, I used PlantUML.
+
+### Video using the program:
+
+https://youtu.be/ihF1tzWcAO8

@@ -8,16 +8,18 @@ Use Case Diagram
 
 **Use Cases and Descriptions**
 
-Use Case | Description
-
-Add Song | Allows the user to add a new song to the music library by entering its title, artist, and play count.
-Add Song to Library | Internal logic that adds the created song object to the song list.
-Display Add Song Confirmation | Confirms to the user that the song has been added to the library.
-Remove Song | Prompts the user to enter the title of a song they wish to remove.
-Display Remove Error | Informs the user if the specified song does not exist in the library.
-Print All Songs | Displays the full list of songs currently in the library.
-Print Songs Over Play Count | Prompts the user to enter a number, then filters and displays songs with more than that play count.
-Exit Application | Terminates the application.
+![image](https://github.com/user-attachments/assets/be80bee9-71a3-4f02-9b2f-f25c4a2b0faa)
 
 
+**Class Diagram**
+
+![image](https://github.com/user-attachments/assets/6734a90e-be3f-4a2f-a629-cd0349ec836c)
+
+**Class Descriptions**
+
+MusicApp
+The MusicApp class acts as the entry point for the application. It maintains the music library (a list of Song objects), handles user input via the console, and provides functionality to add, remove, and display songs. It also includes logic for filtering songs based on play count.
+
+Song
+The song class models a song with attributes: title, artist, and play count. Once created, the title and artist remain fixed, while the play count can be accessed and displayed. The class also overrides toString() for clean, formatted output.
 

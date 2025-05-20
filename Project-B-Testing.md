@@ -11,6 +11,7 @@ Stopping the ability to put in normal text as a mark, has to be a number:
 ![image](https://github.com/user-attachments/assets/4fd756bb-01a7-40ec-b042-dc2dd5a120d7)
 
 Stopping the ability to put an empty student ID:
+
 ![image](https://github.com/user-attachments/assets/d06eed63-90ce-4cda-b5a2-547d9c7733f5)
 
 Stopping the ability to create a module without a title:
